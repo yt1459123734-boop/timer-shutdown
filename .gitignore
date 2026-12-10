@@ -1,0 +1,11 @@
+build/
+dist/
+__pycache__/
+*.py[cod]
+shutdown_config.ini
+*.exe
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
